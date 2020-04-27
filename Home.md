@@ -16,7 +16,7 @@ Instead of forking the code base, conditional compilation will be used to contro
 ### Code Changes to Support the Low Cost Oven
 1. Ignore front-to-rear differential failure code.
 2. Drive relay K908, port PB3, for the stone element.
-3. Continue to drive both upper triacs.
+3. Drive the upper front triac and DLB.
 4. Ignore the rear TC's.  Drive the lower relay and upper triac using the front TC's.
 5. The lower rear relay will be repurposed to drive the door lock motor for latching the door.
 6. Input A4 will be used to detect the home position of the door lock motor.
