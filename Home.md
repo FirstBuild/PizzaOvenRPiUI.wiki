@@ -18,7 +18,7 @@ Instead of forking the code base, conditional compilation will be used to contro
 2. Drive relay K908, port PB3, for the stone element.
 3. Continue to drive both upper triacs.
 4. Ignore the rear TC's.  Drive the lower relay and upper triac using the front TC's.
-5. 
+5. TC3 will be repurposed to drive the door lock motor for latching the door.
 
 ### Versioning
 The major version number for the original oven will continue from the existing numbers.  Where the code base must be made different to accommodate the new oven, the major number will start with 20, e.g. 20.1.2 or 20.3.4.5.  Given the rate of releases on the oven, this new scheme should be valid for the foreseeable future.
